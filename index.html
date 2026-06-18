@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Password Strength Checker</h1>
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <div id="strength-bar">
+        <div id="bar"></div>
+    </div>
+
+    <h3 id="strength-text"></h3>
+
+    <div id="suggestions"></div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
